@@ -1,0 +1,812 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronic Spare Parts & TV Motherboards - Ratna Electronics</title>
+    <meta name="description"
+        content="Browse high-quality TV repair components, motherboards, power boards, T-Con boards, and professional spare parts at Ratna Electronics.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        :root {
+            color-scheme: dark;
+            --bg: #020817;
+            --surface: rgba(10, 18, 34, 0.88);
+            --surface-soft: rgba(15, 23, 42, 0.92);
+            --border: rgba(56, 189, 248, 0.18);
+            --text: #f8fafc;
+            --muted: #94a3b8;
+            --accent: #38bdf8;
+            --accent-strong: #0ea5e9;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            min-height: 100vh;
+            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.16), transparent 22%), radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.12), transparent 18%), linear-gradient(180deg, #020817 0%, #02040d 100%);
+            color: var(--text);
+        }
+
+        a {
+            color: inherit;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        .glass {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            backdrop-filter: blur(24px);
+            box-shadow: 0 40px 120px rgba(0, 0, 0, 0.28);
+            /* Removed: position: sticky; top: 0; z-index: 999999999; */
+            /* Fixed: Sticky/z-index only applied to navbar, not all .glass elements */
+        }
+
+        .glass-soft {
+            background: var(--surface-soft);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+
+        .glow {
+            box-shadow: 0 0 30px rgba(56, 189, 248, 0.18);
+        }
+
+        .btn-primary,
+        .btn-secondary,
+        .btn-ghost {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 9999px;
+            font-weight: 700;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent-strong), var(--accent));
+            color: #ffffff;
+            box-shadow: 0 22px 60px rgba(56, 189, 248, 0.24);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 28px 70px rgba(56, 189, 248, 0.32);
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: var(--text);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-2px);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .btn-ghost {
+            background: transparent;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            color: var(--text);
+        }
+
+        .btn-ghost:hover {
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        .hero-float {
+            position: absolute;
+            border-radius: 9999px;
+            background: rgba(14, 165, 233, 0.18);
+            filter: blur(20px);
+            animation: float 16s ease-in-out infinite;
+        }
+
+        .hero-float:nth-child(1) {
+            width: 96px;
+            height: 96px;
+            top: 4rem;
+            left: 5rem;
+            animation-delay: 0s;
+        }
+
+        .hero-float:nth-child(2) {
+            width: 68px;
+            height: 68px;
+            top: 16rem;
+            right: 10rem;
+            animation-delay: 3s;
+        }
+
+        .hero-float:nth-child(3) {
+            width: 112px;
+            height: 112px;
+            bottom: 6rem;
+            left: 8rem;
+            animation-delay: 6s;
+        }
+
+        .hero-float:nth-child(4) {
+            width: 78px;
+            height: 78px;
+            bottom: 10rem;
+            right: 8rem;
+            animation-delay: 9s;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0);
+                opacity: 0.55;
+            }
+
+            50% {
+                transform: translateY(-18px);
+                opacity: 0.85;
+            }
+        }
+
+        .filter-pill {
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.85rem 1.3rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(148, 163, 184, 0.18);
+            background: rgba(255, 255, 255, 0.05);
+            color: #cbd5e1;
+            transition: all 0.25s ease;
+        }
+
+        .filter-pill.active,
+        .filter-pill:hover {
+            color: #ffffff;
+            background: rgba(56, 189, 248, 0.14);
+            border-color: rgba(56, 189, 248, 0.24);
+            box-shadow: 0 8px 30px rgba(56, 189, 248, 0.12);
+        }
+
+        .product-card {
+            border-radius: 32px;
+            overflow: hidden;
+            background: rgba(8, 15, 31, 0.95);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            box-shadow: 0 32px 100px rgba(0, 0, 0, 0.24);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            border-color: rgba(56, 189, 248, 0.24);
+            box-shadow: 0 48px 120px rgba(0, 0, 0, 0.32);
+        }
+
+        .product-image {
+            position: relative;
+            min-height: 240px;
+            overflow: hidden;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.45s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.08);
+        }
+
+        .product-badge {
+            position: absolute;
+            right: 1rem;
+            left: 1rem;
+            padding: 0.55rem 0.9rem;
+            border-radius: 9999px;
+            background: rgba(15, 23, 42, 0.88);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            color: #cffafe;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .product-hover {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, transparent, rgba(0, 0, 0, 0.72));
+            opacity: 0;
+            transition: opacity 0.35s ease;
+        }
+
+        .product-card:hover .product-hover {
+            opacity: 1;
+        }
+
+        .product-meta {
+            position: absolute;
+            left: 1rem;
+            right: 1rem;
+            bottom: 1rem;
+            color: #f8fafc;
+        }
+
+        .product-meta span {
+            display: inline-flex;
+            gap: 0.5rem;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #cbd5e1;
+        }
+
+        .product-body {
+            padding: 1.75rem;
+        }
+
+        .product-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 0.8rem;
+        }
+
+        .product-price {
+            font-size: 1.85rem;
+            font-weight: 800;
+            color: #7dd3fc;
+            margin-bottom: 0.75rem;
+        }
+
+        .product-stock {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 0.9rem;
+        }
+
+        .product-stock.in-stock {
+            color: #4ade80;
+        }
+
+        .product-stock.limited {
+            color: #fbbf24;
+        }
+
+        .product-text {
+            color: #94a3b8;
+            margin-bottom: 1.3rem;
+            min-height: 4.5rem;
+        }
+
+        .product-footer {
+            display: grid;
+            gap: 0.8rem;
+        }
+
+        .featured-slider {
+            overflow: hidden;
+        }
+
+        .featured-track {
+            display: flex;
+            gap: 1.5rem;
+            padding-bottom: 0.25rem;
+            scroll-behavior: smooth;
+        }
+
+        .slider-card {
+            min-width: 320px;
+            flex: 0 0 auto;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            z-index: 90;
+            align-items: center;
+            justify-content: center;
+            background: rgba(1, 7, 19, 0.94);
+            backdrop-filter: blur(24px);
+            padding: 1.5rem;
+        }
+
+        .lightbox.open {
+            display: flex;
+        }
+
+        .lightbox-panel {
+            width: min(96vw, 1080px);
+            max-height: 96vh;
+            border-radius: 32px;
+            overflow: hidden;
+            background: rgba(8, 18, 40, 0.98);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 40px 140px rgba(0, 0, 0, 0.55);
+        }
+
+        .lightbox-content {
+            display: grid;
+            grid-template-columns: 1.05fr 0.95fr;
+            min-height: 420px;
+        }
+
+        .lightbox-image {
+            position: relative;
+            overflow: hidden;
+            background: #020617;
+        }
+
+        .lightbox-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .lightbox-info {
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .lightbox-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .lightbox-header h3 {
+            font-size: 2rem;
+            font-weight: 800;
+            margin-bottom: 0.7rem;
+        }
+
+        .lightbox-header p {
+            color: #94a3b8;
+            line-height: 1.8;
+        }
+
+        .lightbox-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .lightbox-tags span {
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            color: #cffafe;
+            padding: 0.55rem 0.9rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+        }
+
+        .lightbox-price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #7dd3fc;
+            margin-bottom: 1rem;
+        }
+
+        .lightbox-details {
+            display: grid;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .lightbox-details div {
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+            border-radius: 28px;
+            padding: 1rem 1.25rem;
+        }
+
+        .lightbox-details div p:first-child {
+            color: #94a3b8;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.14em;
+            margin-bottom: 0.4rem;
+        }
+
+        .lightbox-detail-value {
+            font-size: 1rem;
+            color: #f8fafc;
+        }
+
+        .lightbox-specs {
+            list-style: disc inside;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .lightbox-actions {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .lightbox-close,
+        .lightbox-nav {
+            position: absolute;
+            width: 3.5rem;
+            height: 3.5rem;
+            border-radius: 9999px;
+            display: grid;
+            place-items: center;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            color: #f8fafc;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+        }
+
+        .lightbox-close:hover,
+        .lightbox-nav:hover {
+            transform: translateY(-2px);
+            background: rgba(56, 189, 248, 0.16);
+        }
+
+        .contact-apps {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+
+        .contact-youtube img,
+        .contact-viber img,
+        .contact-whatsapp img {
+            width: 45px;
+            height: 45px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 50%;
+            /* Removed hardcoded positioning: position: relative; bottom: 5.5rem; left: 47.5rem; */
+            /* Fixed: Icons now use flexbox container spacing via .contact-apps */
+        }
+
+        .lightbox-close {
+            top: 1.2rem;
+            right: 1.2rem;
+        }
+
+        .lightbox-nav.prev {
+            top: 50%;
+            left: 1.2rem;
+            transform: translateY(-50%);
+        }
+
+        .lightbox-nav.next {
+            top: 50%;
+            right: 1.2rem;
+            transform: translateY(-50%);
+        }
+
+        .product-stock-box {
+            display: inline-flex;
+            gap: 0.5rem;
+            align-items: center;
+            padding: 0.55rem 0.9rem;
+            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: #cbd5e1;
+            font-size: 0.82rem;
+        }
+
+        .product-label {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            padding: 0.55rem 0.9rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.02em;
+        }
+
+        .product-label.best {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0.16), rgba(56, 189, 248, 0.16));
+            color: #cffafe;
+        }
+
+        .product-label.new {
+            background: linear-gradient(135deg, rgba(165, 180, 252, 0.16), rgba(56, 189, 248, 0.16));
+            color: #a5f3fc;
+        }
+
+        .product-label.limited {
+            background: linear-gradient(135deg, rgba(251, 191, 36, 0.16), rgba(245, 158, 11, 0.16));
+            color: #fef08a;
+        }
+
+        .floating-btn {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            z-index: 1000;
+            transition: transform 0.25s ease;
+        }
+
+        .floating-btn:hover {
+            transform: translateY(-4px);
+        }
+
+        @media (max-width: 1024px) {
+            .lightbox-content {
+                grid-template-columns: 1fr;
+            }
+
+            .lightbox-close,
+            .lightbox-nav {
+                width: 3rem;
+                height: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-float {
+                display: none;
+            }
+
+            .filter-pill {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .product-body {
+                padding: 1.5rem;
+            }
+
+            .lightbox-panel {
+                width: 100%;
+            }
+
+            .lightbox-content {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
+
+            .lightbox-image {
+                height: 280px;
+            }
+
+            .lightbox-info {
+                padding: 1.5rem;
+            }
+
+            .lightbox-nav.prev {
+                left: 0.75rem;
+            }
+
+            .lightbox-nav.next {
+                right: 0.75rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-slate-950 text-white">
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-blue-600 dark:text-blue-400">
+                    Ratna Electronics
+                </h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 lg:space-x-8">
+                <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Home</a>
+                <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Services</a>
+                <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Shop</a>
+                <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">About</a>
+                <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Contact</a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 pb-4">
+            <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+            <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a>
+            <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Shop</a>
+            <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+            <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+        </div>
+    </div>
+</nav>
+    <section class="relative overflow-hidden pt-28 pb-20 bg-slate-950">
+        <div class="hero-float"></div>
+        <div class="hero-float"></div>
+        <div class="hero-float"></div>
+        <div class="hero-float"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid gap-12 lg:grid-cols-[1.1fr_0.9fr] items-center">
+                <div data-aos="fade-up">
+                    <p class="text-xs uppercase tracking-[0.35em] text-sky-300 mb-4">Electronic Spare Parts & TV
+                        Motherboards</p>
+                    <h1 class="text-4xl md:text-5xl font-bold tracking-tight leading-tight mb-6">Premium Store for
+                        High-End Repair Components</h1>
+                    <p class="text-lg text-slate-300 max-w-3xl leading-relaxed mb-8">Browse high-quality TV repair
+                        components, motherboards, power boards, T-Con boards, and premium spare parts for professional
+                        repair specialists.</p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#products-grid" class="btn-primary px-7 py-4">Browse Products</a>
+                        <a href="https://wa.me/9779851216859" target="_blank" class="btn-secondary px-7 py-4">WhatsApp
+                            Order</a>
+                        <a href="#featured-slider" class="btn-ghost px-7 py-4">Featured Picks</a>
+                    </div>
+                </div>
+                <div class="glass p-8 rounded-[36px] shadow-2xl border border-slate-700/70" data-aos="fade-left"
+                    data-aos-delay="150">
+                    <div class="grid gap-5">
+                        <div
+                            class="flex items-center justify-between gap-4 p-6 rounded-[32px] bg-slate-900 border border-slate-700">
+                            <div>
+                                <p class="text-slate-400 uppercase tracking-[0.24em] text-xs mb-2">Premium Inventory</p>
+                                <h2 class="text-4xl font-bold text-white">85+</h2>
+                                <p class="text-slate-400 mt-2">Quality-tested components ready to ship.</p>
+                            </div>
+                            <div class="text-sky-400 text-4xl"><i class="fas fa-star"></i></div>
+                        </div>
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div class="p-5 rounded-[32px] bg-slate-900 border border-slate-700">
+                                <p class="text-slate-400 uppercase tracking-[0.24em] text-xs mb-2">Fast Shipping</p>
+                                <p class="font-semibold text-white">Same-day order fulfillment</p>
+                            </div>
+                            <div class="p-5 rounded-[32px] bg-slate-900 border border-slate-700">
+                                <p class="text-slate-400 uppercase tracking-[0.24em] text-xs mb-2">Expert Support</p>
+                                <p class="font-semibold text-white">WhatsApp support 24/7</p>
+                            </div>
+                        </div>
+                        <div class="p-5 rounded-[32px] bg-slate-900 border border-slate-700">
+                            <p class="text-slate-400 uppercase tracking-[0.24em] text-xs mb-2">Premium Experience</p>
+                            <p class="text-slate-300 leading-relaxed">A luxury electronics shopping experience with
+                                curated high-end parts and clear availability labels.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="relative z-40 bg-slate-950/95 backdrop-blur-xl border-b border-slate-800 shadow-inner"></section>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+        <div class="glass p-5 rounded-[32px] shadow-xl border border-slate-700/70">
+            <div class="grid gap-4 lg:grid-cols-[1.8fr_1fr_1fr] items-center">
+                <div class="relative">
+                    <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400"></i>
+                    <input id="search-input" type="search"
+                        placeholder="Search Samsung, LG, Sony, motherboards, drivers..."
+                        class="w-full bg-transparent border border-slate-700/80 text-white pl-12 pr-4 py-4 rounded-3xl focus:outline-none focus:border-sky-400 transition" />
+                </div>
+                <select id="sort-filter"
+                    class="w-full bg-transparent border border-slate-700/80 text-white px-4 py-4 rounded-3xl focus:outline-none focus:border-sky-400 transition">
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                    <option value="rating">Top Rated</option>
+                </select>
+                <div class="grid gap-2">
+                    <label class="text-xs uppercase tracking-[0.24em] text-slate-400">Max Price</label>
+                    <div class="flex items-center gap-4">
+                        <input id="price-range" type="range" min="500" max="8000" step="50" value="8000"
+                            class="w-full accent-sky-400" />
+                        <span id="price-display" class="text-slate-200 font-semibold">Rs 8,000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5 space-y-3">
+                <div class="flex flex-wrap gap-3" id="category-pills">
+                    <button class="filter-pill active" data-category="all">All Categories</button>
+                    <button class="filter-pill" data-category="motherboard">Motherboards</button>
+                    <button class="filter-pill" data-category="powerboard">Power Boards</button>
+                    <button class="filter-pill" data-category="tcon">T-Con Boards</button>
+                    <button class="filter-pill" data-category="component">IC Components</button>
+                    <button class="filter-pill" data-category="driver">LED Driver Boards</button>
+                    <button class="filter-pill" data-category="smart">Smart TV Parts</button>
+                </div>
+                <div class="flex flex-wrap gap-3" id="stock-pills">
+                    <button class="filter-pill active" data-stock="all">All Stock</button>
+                    <button class="filter-pill" data-stock="in">In Stock</button>
+                    <button class="filter-pill" data-stock="limited">Limited Stock</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <section class="py-12 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between mb-8">
+                <div>
+                    <p class="text-sky-400 uppercase tracking-[0.24em] text-sm mb-2">Shop premium parts</p>
+                    <h2 class="text-3xl md:text-4xl font-bold">Electronic Spare Parts & TV Motherboards</h2>
+                </div>
+                <div class="text-slate-400">Browse high-quality TV repair components for a luxury repair workflow.</div>
+            </div>
+            <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+    
+    <footer class="bg-slate-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Ratna Electronics</h3>
+                    <p class="text-slate-400">Premium electronics repair and spare parts in Kathmandu.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Categories</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#" class="hover:text-white transition">Motherboards</a></li>
+                        <li><a href="#" class="hover:text-white transition">Power Boards</a></li>
+                        <li><a href="#" class="hover:text-white transition">T-Con Boards</a></li>
+                        <li><a href="#" class="hover:text-white transition">IC Components</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <p class="text-slate-400">Kathmandu, Nepal</p>
+                    <a href="https://wa.me/9779851216859" class="text-green-400 hover:text-green-300 transition">+977
+                        9851216859</a>
+                </div>
+                <!-- <div class="contact-apps">
+                    <a class="contact-youtube" href="https://www.facebook.com/ratnaelectronics">
+                        <img src="Screenshot 2026-05-16 130624.png" alt="">
+                    </a>
+
+                    <a class="contact-whatsapp" href="https://www.instagram.com/ratnaelectronics">
+                        <img src="Screenshot 2026-05-16 131025.png" alt="">
+                    </a>
+                </div> -->
+            </div>
+            <div class="border-t border-slate-800 mt-8 pt-8 text-center text-slate-500">
+                <p>&copy; 2026 Ratna Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/shop.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

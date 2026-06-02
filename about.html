@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - LED LCD Repair Ratna Electronics</title>
+    <meta name="description"
+        content="Learn about Ratna Electronics, a premium electronics repair and spare parts company in Kathmandu, Nepal with 10+ years of experience.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
+
+        .dark .glass {
+            background: rgba(5, 12, 27, 0.68);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .glow {
+            box-shadow: 0 0 28px rgba(56, 189, 248, 0.32);
+        }
+
+        .floating-btn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            z-index: 1000;
+        }
+
+        .hero-bg {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, #020817 0%, #040a16 50%, #02040d 100%);
+        }
+
+        .hero-bg::before,
+        .hero-bg::after,
+        .hero-bg .hero-light {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(110px);
+            opacity: 0.5;
+            transform: translate3d(0, 0, 0);
+            animation: float 12s ease-in-out infinite;
+        }
+
+        .hero-bg::before {
+            width: 360px;
+            height: 360px;
+            top: -120px;
+            left: -100px;
+            background: rgba(56, 189, 248, 0.18);
+        }
+
+        .hero-bg::after {
+            width: 420px;
+            height: 420px;
+            bottom: -150px;
+            right: -140px;
+            background: rgba(14, 165, 233, 0.13);
+            animation-duration: 16s;
+        }
+
+        .hero-bg .hero-light {
+            width: 220px;
+            height: 220px;
+            top: 30%;
+            left: 70%;
+            background: rgba(56, 189, 248, 0.1);
+            animation-duration: 10s;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.08), transparent 28%),
+                radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.07), transparent 30%);
+        }
+
+        .section-block {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-block::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.05), transparent 18%);
+            pointer-events: none;
+        }
+
+        .section-title {
+            font-size: clamp(2rem, 3vw, 3.5rem);
+            line-height: 1.05;
+        }
+
+        .section-subtitle {
+            color: #94a3b8;
+        }
+
+        .hero-cta .btn-primary,
+        .hero-cta .btn-secondary {
+            min-width: 180px;
+        }
+
+        .hero-cta .btn-primary {
+            background: linear-gradient(135deg, #0ea5e9, #38bdf8);
+        }
+
+        .hero-cta .btn-secondary {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(148, 163, 184, 0.18);
+        }
+
+        .hero-cta .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .intro-grid {
+            gap: 2.5rem;
+        }
+
+        .workshop-visual {
+            position: relative;
+            min-height: 520px;
+            border-radius: 36px;
+            background: linear-gradient(180deg, rgba(8, 17, 34, 0.9), rgba(4, 8, 18, 1));
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+            overflow: hidden;
+        }
+
+        .workshop-visual::before,
+        .workshop-visual::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            opacity: 0.4;
+        }
+
+        .workshop-visual::before {
+            width: 240px;
+            height: 240px;
+            top: -60px;
+            right: -40px;
+            background: rgba(56, 189, 248, 0.16);
+        }
+
+        .workshop-visual::after {
+            width: 180px;
+            height: 180px;
+            bottom: -50px;
+            left: -30px;
+            background: rgba(14, 165, 233, 0.12);
+        }
+
+        .workshop-frame {
+            position: absolute;
+            inset: 24px;
+            border-radius: 28px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(7, 15, 29, 0.75);
+            display: grid;
+            place-items: center;
+            padding: 2rem;
+        }
+
+        .workshop-frame span {
+            display: block;
+            font-size: 5rem;
+            color: rgba(56, 189, 248, 0.35);
+        }
+
+        .about-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.9rem 1.2rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            background: rgba(56, 189, 248, 0.08);
+            color: #cfeafe;
+            font-weight: 600;
+            margin-right: 0.75rem;
+        }
+
+        .about-pill:last-child {
+            margin-right: 0;
+        }
+
+        .feature-card,
+        .stat-card,
+        .gallery-item,
+        .trust-card,
+        .testimonial-card {
+            border-radius: 32px;
+        }
+
+        .feature-card,
+        .stat-card,
+        .trust-card,
+        .testimonial-card {
+            background: rgba(7, 15, 29, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.22);
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .btn-secondary {
+            background-color: #53ad53;
+        }
+
+        .feature-card:hover,
+        .stat-card:hover,
+        .gallery-item:hover,
+        .trust-card:hover,
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 34px 90px rgba(0, 0, 0, 0.28);
+        }
+
+        .feature-card i,
+        .trust-card i,
+        .testimonial-avatar {
+            color: #38bdf8;
+        }
+
+        .feature-card i,
+        .trust-card i {
+            font-size: 2rem;
+        }
+
+        .stats-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.5rem;
+        }
+
+        .stat-card {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: clamp(2.5rem, 4vw, 4rem);
+            font-weight: 800;
+            color: #38bdf8;
+            margin-bottom: 0.75rem;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            gap: 1rem;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            min-height: 220px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.12);
+        }
+
+        .gallery-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(180deg, rgba(7, 15, 29, 0.45), rgba(2, 7, 24, 0.7));
+            pointer-events: none;
+        }
+
+        .gallery-item img,
+        .gallery-item .gallery-shot {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.45s ease;
+        }
+
+        .gallery-item:hover .gallery-shot {
+            transform: scale(1.08);
+        }
+
+        .gallery-caption {
+            position: absolute;
+            bottom: 1rem;
+            left: 1rem;
+            color: #e2e8f0;
+            z-index: 2;
+            font-weight: 600;
+            background: rgba(2, 7, 24, 0.75);
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .trust-grid {
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .trust-card {
+            padding: 2rem;
+        }
+
+        .trust-card h3 {
+            color: #ffffff;
+        }
+
+        .testimonial-grid {
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .testimonial-card {
+            padding: 2rem;
+        }
+
+        .workshop-img {
+            width: 100%;
+            max-width: 470px;
+            height: auto;
+            margin-top: 2rem;
+        }
+
+        .testimonial-avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 9999px;
+            background: #0f172a;
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            display: grid;
+            place-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-stars {
+            color: #38bdf8;
+            margin-top: 0.9rem;
+        }
+
+        .contact-apps {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+        .contact-youtube img,
+        .contact-viber img,
+        .contact-whatsapp img {
+            width: 45px;
+            height: 45px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 50%;
+            /* Removed hardcoded positioning: position: relative; bottom: 3.5rem; left: 47.5rem; */
+            /* Fixed: Icons now use flexbox container spacing via .contact-apps */
+        }
+
+        .cta-banner {
+            background: radial-gradient(circle at top, rgba(56, 189, 248, 0.14), transparent 18%),
+                radial-gradient(circle at bottom, rgba(14, 165, 233, 0.12), transparent 20%),
+                linear-gradient(135deg, #020817, #02040d);
+        }
+
+        .cta-banner .btn-primary {
+            box-shadow: 0 22px 60px rgba(56, 189, 248, 0.24);
+            background-color: #5353cf;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) translateX(0);
+            }
+
+            50% {
+                transform: translateY(18px) translateX(14px);
+            }
+        }
+
+        @media (max-width: 767px) {
+
+            .stats-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .workshop-visual {
+                min-height: 420px;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-100 transition-colors duration-300">
+    <!-- Navbar -->
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-blue-600 dark:text-blue-400">
+                    Ratna Electronics
+                </h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 lg:space-x-8">
+                <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Home</a>
+                <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Services</a>
+                <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Shop</a>
+                <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">About</a>
+                <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Contact</a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 pb-4">
+            <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+            <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a>
+            <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Shop</a>
+            <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+            <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg pt-28 pb-24 text-white relative section-block overflow-hidden">
+        <div class="hero-light"></div>
+        <div class="hero-overlay"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+                <div class="space-y-8" data-aos="fade-up">
+                    <div class="inline-flex items-center gap-3 mb-4">
+                        <span class="badge"><i class="fas fa-shield-alt"></i> Trusted Since 2014</span>
+                    </div>
+                    <h1 class="section-title font-bold leading-tight">About LED LCD Repair Ratna Electronics</h1>
+                    <p class="text-lg text-slate-300 max-w-2xl">Kathmandu’s trusted destination for professional LED/LCD
+                        TV repair and premium electronic spare parts.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 hero-cta mt-8">
+                        <a href="contact.html" class="btn-primary px-8 py-4 rounded-full">Contact Us</a>
+                        <a href="https://wa.me/9779851216859" target="_blank"
+                            class="btn-secondary px-8 py-4 rounded-full">WhatsApp Chat</a>
+                    </div>
+                </div>
+                <div class="glass p-10 rounded-[36px] border border-white/10 shadow-2xl" data-aos="zoom-in"
+                    data-aos-delay="100">
+                    <div class="flex flex-col gap-6">
+                        <div
+                            class="flex items-center justify-between p-6 bg-slate-950/90 rounded-3xl border border-slate-700">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Repair Accuracy</p>
+                                <p class="text-2xl font-semibold text-slate-100">99.2%</p>
+                            </div>
+                            <div class="text-5xl text-blue-400"><i class="fas fa-heartbeat"></i></div>
+                        </div>
+                        <div
+                            class="flex items-center justify-between p-6 bg-slate-950/90 rounded-3xl border border-slate-700">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Spare Part Quality</p>
+                                <p class="text-2xl font-semibold text-slate-100">Genuine & Verified</p>
+                            </div>
+                            <div class="text-5xl text-blue-400"><i class="fas fa-cube"></i></div>
+                        </div>
+                        <div
+                            class="flex items-center justify-between p-6 bg-slate-950/90 rounded-3xl border border-slate-700">
+                            <div>
+                                <p class="text-sm uppercase tracking-[0.24em] text-slate-400">Customer Care</p>
+                                <p class="text-2xl font-semibold text-slate-100">24/7 Support</p>
+                            </div>
+                            <div class="text-5xl text-blue-400"><i class="fas fa-headset"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Introduction -->
+    <section class="py-24 bg-slate-950 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 xl:grid-cols-2 gap-16 intro-grid items-center">
+                <div data-aos="fade-right">
+                    <p class="about-pill"><i class="fas fa-building"></i> Premium Electronics Repair</p>
+                    <h2 class="section-title font-bold mb-6">A Story of Expertise, Trust, and Precision</h2>
+                    <p class="text-slate-300 mb-6">Founded in Kathmandu, Ratna Electronics has grown from a local repair
+                        shop into a trusted partner for LED/LCD TV repair and premium spare parts. Our brand is built on
+                        transparently delivering exceptional service, technical accuracy, and genuine components to
+                        every customer.</p>
+                    <p class="text-slate-300 mb-6">We blend international-level repair standards with a customer-first
+                        mindset. Every repair is guided by careful diagnostics, precise components, and clear
+                        communication so you can trust your device is in expert hands.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="glass p-6 rounded-3xl">
+                            <p class="text-3xl font-bold text-blue-400">12+</p>
+                            <p class="text-slate-400 mt-2">Years of Experience</p>
+                        </div>
+                        <div class="glass p-6 rounded-3xl">
+                            <p class="text-3xl font-bold text-blue-400">5000+</p>
+                            <p class="text-slate-400 mt-2">Repairs Completed</p>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left">
+                    <div class="workshop-visual">
+                        <div class="workshop-frame text-center text-slate-200">
+                            <h3 class="text-3xl font-bold">Modern Repair Workshop</h3>
+                            <img class="workshop-img text-center text-slate-200"
+                                src="WhatsApp Image 2026-05-15 at 7.31.39 PM.jpeg" alt="Modern Repair Workshop">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 bg-gray-900 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="about-pill mx-auto">Why Customers Choose Us</p>
+                <h2 class="section-title font-bold">World-Class Service Built for Every Repair</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4">Our promise is built on expertise, genuine parts,
+                    speed, and clear communication for every customer.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up">
+                    <i class="fas fa-user-check mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Expert Technicians</h3>
+                    <p class="text-slate-400">Technicians with deep experience in LED/LCD TV diagnostics and board-level
+                        repairs.</p>
+                </div>
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-box-open mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Genuine Components</h3>
+                    <p class="text-slate-400">Only authentic spare parts used, ensuring repairs are reliable and
+                        long-lasting.</p>
+                </div>
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-bolt mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Fast Repair Process</h3>
+                    <p class="text-slate-400">Efficient workflows and quick updates that respect your schedule.</p>
+                </div>
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-wallet mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Affordable Pricing</h3>
+                    <p class="text-slate-400">Clear pricing and honest assessments without hidden fees.</p>
+                </div>
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up" data-aos-delay="400">
+                    <i class="fas fa-microscope mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Advanced Diagnostics</h3>
+                    <p class="text-slate-400">Precision tools uncover issues quickly so repairs are accurate from the
+                        start.</p>
+                </div>
+                <div class="feature-card p-8 rounded-[32px] text-center" data-aos="fade-up" data-aos-delay="500">
+                    <i class="fas fa-thumbs-up mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Customer Satisfaction</h3>
+                    <p class="text-slate-400">A supportive repair experience designed to build trust every step of the
+                        way.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Achievements -->
+    <section class="py-24 bg-slate-950 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="about-pill mx-auto">Our Impact</p>
+                <h2 class="section-title font-bold">Experience That Inspires Confidence</h2>
+            </div>
+            <div class="grid stats-grid mb-12" data-aos="fade-up" data-aos-delay="100">
+                <div class="stat-card">
+                    <div class="stat-value">5000+</div>
+                    <p class="text-slate-400">Repairs Completed</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">12+</div>
+                    <p class="text-slate-400">Years Experience</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">98%</div>
+                    <p class="text-slate-400">Happy Customers</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">1000+</div>
+                    <p class="text-slate-400">Spare Parts Sold</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="glass p-8 rounded-[32px]" data-aos="fade-right">
+                    <h3 class="text-2xl font-semibold mb-4">Proven Repair Quality</h3>
+                    <p class="text-slate-400">Every repair follows a strict quality checklist, from diagnostics to final
+                        testing, ensuring your TV returns in premium condition.</p>
+                </div>
+                <div class="glass p-8 rounded-[32px]" data-aos="fade-left">
+                    <h3 class="text-2xl font-semibold mb-4">Trusted Customer Care</h3>
+                    <p class="text-slate-400">We provide transparent timelines, honest recommendations, and ongoing
+                        support after service completion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Workshop & Team Showcase -->
+    <section class="py-24 bg-gray-900 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="about-pill mx-auto">Workshop Showcase</p>
+                <h2 class="section-title font-bold">Behind the Scenes of Every Repair</h2>
+                <p class="text-slate-400 max-w-2xl mx-auto mt-4">Explore our environment, tools, and team in a premium
+                    presentation that reflects our professional standards.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item xl:col-span-5" data-aos="fade-up">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="gallery-caption">Motherboard Repair Lab</div>
+                </div>
+                <div class="gallery-item xl:col-span-4" data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <div class="gallery-caption">LED/LCD Display Diagnostics</div>
+                </div>
+                <div class="gallery-item xl:col-span-3" data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="gallery-caption">Technician Expertise</div>
+                </div>
+                <div class="gallery-item xl:col-span-4" data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="gallery-caption">Advanced Repair Equipment</div>
+                </div>
+                <div class="gallery-item xl:col-span-4" data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-boxes"></i>
+                    </div>
+                    <div class="gallery-caption">Genuine Spare Parts</div>
+                </div>
+                <div class="gallery-item xl:col-span-4" data-aos="fade-up" data-aos-delay="500">
+                    <div
+                        class="gallery-shot bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 flex items-center justify-center text-white text-5xl">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="gallery-caption">Professional Team</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="py-24 bg-slate-950 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="trust-card p-10 rounded-[32px]" data-aos="fade-right">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="text-4xl"><i class="fas fa-bullseye"></i></span>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Our Mission</h3>
+                            <p class="text-slate-400 mt-2">Deliver world-class LED/LCD repair and premium spare parts
+                                with integrity, speed, and care.</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400">We aim to restore devices confidently, protect customer investments, and
+                        set the standard for repair excellence in Kathmandu.</p>
+                </div>
+                <div class="trust-card p-10 rounded-[32px]" data-aos="fade-left">
+                    <div class="flex items-center gap-4 mb-6">
+                        <span class="text-4xl"><i class="fas fa-eye"></i></span>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Our Vision</h3>
+                            <p class="text-slate-400 mt-2">Become the trusted premium repair brand known for
+                                reliability, technical mastery, and customer confidence.</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400">We see a future where every TV repair and spare part purchase is guided by
+                        expertise, transparency, and professional care.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust & Professionalism -->
+    <section class="py-24 bg-gray-900 section-block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="about-pill mx-auto">Trust & Professionalism</p>
+                <h2 class="section-title font-bold">Reliable Standards for Every Repair</h2>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card" data-aos="fade-up">
+                    <i class="fas fa-check-circle mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Genuine Parts Warranty</h3>
+                    <p class="text-slate-400">We back our genuine parts with warranty support so your repair is
+                        protected.</p>
+                </div>
+                <div class="trust-card" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-toolbox mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Professional Repair Standards</h3>
+                    <p class="text-slate-400">Every repair follows strict service protocols and quality checks.</p>
+                </div>
+                <div class="trust-card" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-microscope mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Advanced Repair Equipment</h3>
+                    <p class="text-slate-400">We use modern diagnostic and repair tools for reliable diagnostics and
+                        board-level fixes.</p>
+                </div>
+                <div class="trust-card" data-aos="fade-up" data-aos-delay="300">
+                    <i class="fas fa-headset mb-5"></i>
+                    <h3 class="text-xl font-semibold mb-3">Fast Customer Support</h3>
+                    <p class="text-slate-400">Dedicated support via WhatsApp, phone, and direct consultation keeps
+                        customers informed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-24 cta-banner text-white section-block">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="fade-up">
+            <h2 class="section-title font-bold mb-4">Need Professional TV Repair or Spare Parts?</h2>
+            <p class="text-slate-300 mb-8">Get premium support from LED LCD Repair Ratna Electronics with trusted
+                service and expert components.</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="contact.html" class="btn-primary px-10 py-4 rounded-full">Contact Now</a>
+                <a href="https://wa.me/9779851216859" target="_blank"
+                    class="btn-secondary px-10 py-4 rounded-full">WhatsApp Order</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Ratna Electronics</h3>
+                    <p class="text-gray-400">Premium electronics repair and spare parts in Kathmandu, Nepal.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">LED TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">LCD TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Motherboard Repair</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Shop</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <p class="text-gray-400">Kathmandu, Nepal</p>
+                    <a href="https://wa.me/9779851216859" class="text-green-400 hover:text-green-300 transition">+977
+                        9851216859</a>
+                </div>
+                <!-- <div class="contact-apps">
+                    <a class="contact-youtube" href="https://www.facebook.com/ratnaelectronics">
+                        <img src="Screenshot 2026-05-16 130624.png" alt="">
+                    </a>
+
+                    <a class="contact-whatsapp" href="https://www.instagram.com/ratnaelectronics">
+                        <img src="Screenshot 2026-05-16 131025.png" alt="">
+                    </a>
+                </div> -->
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Ratna Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/9779851216859" target="_blank"
+        class="floating-btn bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg glow transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

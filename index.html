@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LED LCD Repair Ratna Electronics - Premium Electronics Repair & Spare Parts</title>
+    <meta name="description"
+        content="Professional LED/LCD TV repair and electronic spare parts in Kathmandu, Nepal. Trusted electronics repair services with premium quality components.">
+    <meta name="keywords"
+        content="LED TV repair, LCD TV repair, electronics spare parts, Kathmandu, Nepal, motherboard repair">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass {
+            background: rgba(216, 210, 210, 0.08);
+            backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            box-shadow: 0 28px 75px rgba(0, 0, 0, 0.25);
+        }
+
+        .dark .glass {
+            background: rgba(27, 29, 36, 0.78);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            color: white;
+        }
+
+        .glow {
+            box-shadow: 0 0 34px rgba(59, 130, 246, 0.55);
+        }
+
+        .hero-bg {
+            position: relative;
+            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.18), transparent 20%), radial-gradient(circle at bottom right, rgba(14, 165, 233, 0.08), transparent 18%), linear-gradient(135deg, #050f27 0%, #0d0f18 100%);
+            overflow: hidden;
+        }
+
+        .hero-bg::before,
+        .hero-bg::after {
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(90px);
+            opacity: 0.75;
+            pointer-events: none;
+        }
+
+        .hero-bg::before {
+            width: 360px;
+            height: 360px;
+            top: -100px;
+            left: -80px;
+            background: rgba(56, 189, 248, 0.24);
+        }
+
+        .hero-bg::after {
+            width: 480px;
+            height: 480px;
+            bottom: -120px;
+            right: -90px;
+            background: rgba(14, 165, 233, 0.16);
+        }
+
+        .hero-wave {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 25% 18%, rgba(56, 189, 248, 0.18), transparent 24%), radial-gradient(circle at 75% 12%, rgba(14, 165, 233, 0.14), transparent 20%), repeating-linear-gradient(180deg, transparent 0, transparent 52px, rgba(59, 130, 246, 0.03) 52px, rgba(59, 130, 246, 0.03) 54px);
+            opacity: 0.76;
+            pointer-events: none;
+        }
+
+        .hero-particles {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .hero-particle {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            border-radius: 9999px;
+            background: rgba(56, 189, 248, 0.5);
+            animation: float 12s infinite ease-in-out;
+            opacity: 0.7;
+        }
+
+        .hero-dot {
+            position: absolute;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background: rgba(14, 165, 233, 0.35);
+            box-shadow: 0 0 20px rgba(14, 165, 233, 0.2);
+            pointer-events: none;
+        }
+
+        .hero-dot.alt {
+            background: rgba(56, 189, 248, 0.35);
+        }
+
+        .hero-actions a {
+            transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+        }
+
+        .hero-actions a:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 20px 45px rgba(56, 189, 248, 0.22);
+        }
+
+        .service-action {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            padding: 0.95rem 1.25rem;
+            background: #0284c7;
+            color: white;
+            border-radius: 9999px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .service-action:hover {
+            transform: translateY(-2px);
+            background: #0ea5e9;
+            box-shadow: 0 18px 40px rgba(2, 132, 199, 0.25);
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.85rem 1rem;
+            border-radius: 9999px;
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            background: rgba(255, 255, 255, 0.05);
+            color: #cbd5e1;
+            font-size: 0.92rem;
+            backdrop-filter: blur(18px);
+            margin-top: 100px;
+        }
+
+        .product-badge,
+        .stock-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.45rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #dbeafe;
+            background: rgba(56, 189, 248, 0.14);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+        }
+
+        .shop-filter {
+            background: rgba(7, 15, 29, 0.92);
+            border: 1px solid rgba(56, 189, 248, 0.14);
+            box-shadow: 0 30px 90px rgba(0, 0, 0, 0.24);
+        }
+
+        .filter-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.85rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            border: 1px solid rgba(148, 163, 184, 0.2);
+            color: #cbd5e1;
+            background: rgba(148, 163, 184, 0.05);
+            transition: all 0.25s ease;
+            cursor: pointer;
+        }
+
+        .filter-pill:hover,
+        .filter-pill.active {
+            color: #ffffff;
+            background: rgba(14, 165, 233, 0.18);
+            border-color: rgba(56, 189, 248, 0.22);
+            box-shadow: 0 18px 40px rgba(14, 165, 233, 0.12);
+        }
+
+        .product-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.55rem 0.9rem;
+            border-radius: 9999px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+            color: #dbeafe;
+        }
+
+        .product-image {
+            position: relative;
+            width: 100%;
+            min-height: 190px;
+            border-radius: 32px;
+            overflow: hidden;
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.96) 100%);
+            display: grid;
+            place-items: center;
+            box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.08);
+            transition: transform 0.35s ease;
+        }
+
+        .product-image i {
+            position: relative;
+            font-size: 3.5rem;
+            color: #38bdf8;
+            z-index: 1;
+        }
+
+        .product-card:hover .product-image {
+            transform: translateY(-4px) scale(1.02);
+        }
+
+        .product-image .image-gradient {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 30% 30%, rgba(56, 189, 248, 0.18), transparent 45%), radial-gradient(circle at 70% 20%, rgba(14, 165, 233, 0.16), transparent 40%);
+        }
+
+        #product-modal {
+            backdrop-filter: blur(20px);
+        }
+
+        .modal-image {
+            min-height: 18rem;
+            display: grid;
+            place-items: center;
+            border-radius: 2rem;
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.18), rgba(15, 23, 42, 0.9));
+            box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.12);
+        }
+
+        .modal-image i {
+            font-size: 5rem;
+            color: #7dd3fc;
+        }
+
+        .modal-title {
+            color: #f8fafc;
+        }
+
+        .modal-description {
+            color: #cbd5e1;
+        }
+
+        .modal-price,
+        .modal-stock {
+            color: #e2e8f0;
+        }
+
+        .product-card .stock-badge {
+            background: rgba(16, 185, 129, 0.12);
+            border-color: rgba(16, 185, 129, 0.18);
+            color: #a7f3d0;
+        }
+
+        .product-card[data-stock="limited"] .stock-badge {
+            background: rgba(249, 115, 22, 0.12);
+            border-color: rgba(249, 115, 22, 0.18);
+            color: #fed7aa;
+        }
+
+        .faq-item {
+            border-radius: 24px;
+            background: rgba(8, 18, 35, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            box-shadow: 0 24px 65px rgba(0, 0, 0, 0.18);
+        }
+
+        .faq-summary {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.4rem 1.5rem;
+            cursor: pointer;
+            font-weight: 600;
+            color: #f8fafc;
+            list-style: none;
+        }
+
+        .faq-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem 1.4rem;
+            color: #cbd5e1;
+            line-height: 1.75;
+        }
+
+        .faq-summary .faq-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.4rem;
+            height: 2.4rem;
+            border-radius: 50%;
+            background: rgba(56, 189, 248, 0.14);
+            color: #38bdf8;
+            transition: transform 0.25s ease;
+        }
+
+        .faq-item[open] .faq-summary {
+            background: rgba(56, 189, 248, 0.1);
+        }
+
+        .faq-item[open] .faq-icon {
+            transform: rotate(45deg);
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) translateX(0);
+            }
+
+            50% {
+                transform: translateY(-32px) translateX(18px);
+            }
+        }
+
+        .section-heading {
+            font-size: clamp(2.5rem, 3.3vw, 3.8rem);
+            font-weight: 800;
+            letter-spacing: -0.05em;
+            line-height: 1.05;
+        }
+
+        .section-subtitle {
+            max-width: 760px;
+            margin: 1rem auto 0;
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .hero-quickstats {
+            display: grid;
+            grid-template-columns: 1fr;
+            /* Mobile-first: single column */
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Tablet: 2 columns */
+        @media (min-width: 640px) {
+            .hero-quickstats {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Desktop: responsive auto-fit with adjusted minmax */
+        @media (min-width: 1024px) {
+            .hero-quickstats {
+                grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            }
+        }
+
+        .hero-quickstats .hero-badge {
+            flex: 1 1 auto;
+            width: 100%;
+            justify-content: center;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(56, 189, 248, 0.15);
+            padding: 1rem 1.2rem;
+        }
+
+        .feature-card,
+        .process-step,
+        .brand-card,
+        .stat-card,
+        .testimonial-card,
+        .product-card {
+            border-radius: 28px;
+            background: rgba(8, 18, 35, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+            box-shadow: 0 30px 95px rgba(0, 0, 0, 0.26);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .feature-card:hover,
+        .process-step:hover,
+        .brand-card:hover,
+        .stat-card:hover,
+        .testimonial-card:hover,
+        .product-card:hover,
+        .cta-banner:hover {
+            transform: translateY(-6px);
+            border-color: rgba(56, 189, 248, 0.24);
+            box-shadow: 0 40px 110px rgba(0, 0, 0, 0.32);
+        }
+
+        .testimonial-card {
+            background: rgba(10, 15, 34, 0.95);
+            border: 1px solid rgba(56, 189, 248, 0.12);
+        }
+
+        .testimonial-card p {
+            color: #cbd5e1;
+            line-height: 1.85;
+            margin-top: 0.9rem;
+        }
+
+        .testimonial-card .rating {
+            display: inline-flex;
+            gap: 0.15rem;
+            color: #facc15;
+            margin-top: 0.85rem;
+        }
+
+        .brand-card {
+            min-height: 160px;
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02), 0 24px 70px rgba(0, 0, 0, 0.18);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, background-color 0.35s ease;
+        }
+
+        .brand-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            border-color: rgba(56, 189, 248, 0.3);
+            box-shadow: 0 40px 110px rgba(0, 0, 0, 0.32);
+            background: rgba(12, 24, 48, 0.92);
+        }
+
+        .brand-logo {
+            width: 75px;
+            height: 75px;
+            border-radius: 24px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 1.25rem;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(14, 165, 233, 0.12));
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            box-shadow: 0 18px 45px rgba(14, 165, 233, 0.1);
+        }
+
+        .brand-logo span {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            padding: 0.55rem 0.85rem;
+            border-radius: 9999px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.2);
+            color: #cbd5e1;
+            font-size: 0.82rem;
+            margin-top: 1rem;
+        }
+
+        .brand-trust {
+            border-radius: 28px;
+            background: rgba(8, 18, 35, 0.9);
+            border: 1px solid rgba(56, 189, 248, 0.12);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.24);
+            transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .brand-trust:hover {
+            transform: translateY(-5px);
+            border-color: rgba(56, 189, 248, 0.22);
+            box-shadow: 0 40px 95px rgba(0, 0, 0, 0.28);
+        }
+
+        .brand-trust .icon {
+            width: 3rem;
+            height: 3rem;
+            display: grid;
+            place-items: center;
+            border-radius: 16px;
+            background: rgba(56, 189, 248, 0.12);
+            color: #38bdf8;
+            font-size: 1.2rem;
+        }
+
+        .brand-section {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .brand-section::before {
+            content: '';
+            position: absolute;
+            top: -90px;
+            left: -40px;
+            width: 360px;
+            height: 360px;
+            border-radius: 50%;
+            background: rgba(56, 189, 248, 0.1);
+            filter: blur(120px);
+            pointer-events: none;
+        }
+
+        .brand-section::after {
+            content: '';
+            position: absolute;
+            right: -80px;
+            bottom: -80px;
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: rgba(14, 165, 233, 0.08);
+            filter: blur(100px);
+            pointer-events: none;
+        }
+
+        .brand-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+        }
+
+        @media (min-width: 640px) {
+            .brand-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .brand-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .brand-trust-grid {
+            display: grid;
+            gap: 1rem;
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+        }
+
+        @media (min-width: 768px) {
+            .brand-trust-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .brand-trust-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .brand-trust p {
+            color: #cbd5e1;
+            line-height: 1.7;
+            margin-top: 0.9rem;
+        }
+
+        .brand-card h3 {
+            margin-bottom: 0.75rem;
+        }
+
+        .brand-card p {
+            color: #cbd5e1;
+            line-height: 1.8;
+        }
+
+        .brand-card .brand-logo {
+            margin-left: 0;
+        }
+
+        .brand-card .brand-logo span {
+            letter-spacing: 0.04em;
+        }
+
+        .brand-card .brand-pill {
+            margin-top: 1rem;
+        }
+
+        .brand-card:hover .brand-logo {
+            box-shadow: 0 30px 90px rgba(56, 189, 248, 0.2);
+        }
+
+        .brand-details {
+            min-height: 140px;
+        }
+
+        .brand-section .section-heading {
+            max-width: 10ch;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .brand-section .section-subtitle {
+            max-width: 700px;
+        }
+
+        .brand-section .brand-trust {
+            padding: 1.5rem;
+        }
+
+        .brand-section .brand-trust .icon {
+            min-width: 3rem;
+        }
+
+        .brand-section .brand-card {
+            min-height: auto;
+        }
+
+        .brand-card .brand-logo {
+            border-radius: 28px;
+        }
+
+        .brand-card .brand-logo span {
+            font-size: 1.4rem;
+        }
+
+        .brand-section .brand-card {
+            padding: 2rem;
+        }
+
+        .brand-section .trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            background: rgba(14, 165, 233, 0.12);
+            color: #cbd5e1;
+            font-size: 0.92rem;
+            border: 1px solid rgba(56, 189, 248, 0.16);
+        }
+
+        .brand-section .trust-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brands-holder {
+            overflow: hidden;
+        }
+
+        .brand-section .brand-card .brand-pill {
+            justify-self: start;
+        }
+
+        .brand-section .brand-content {
+            min-height: 145px;
+        }
+
+        .brand-section .brand-trust h3 {
+            font-size: 1rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .brand-section .brand-trust span {
+            color: #cbd5e1;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            margin-bottom: 1.4rem;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            width: 70px;
+            height: 70px;
+        }
+
+        .brand-section .brand-card .brand-logo span {
+            font-size: 1.5rem;
+        }
+
+        .brand-section .brand-card p {
+            color: #cbd5e1;
+        }
+
+        .brand-section .brand-card h3 {
+            color: #f8fafc;
+        }
+
+        .brand-section .brand-grid {
+            gap: 1.5rem;
+        }
+
+        .brand-section .brand-trust-grid {
+            margin-top: 2rem;
+        }
+
+        .brand-section .brand-card .brand-pill {
+            margin-top: 1.25rem;
+        }
+
+        .brand-section .brand-trust .icon {
+            background: rgba(56, 189, 248, 0.12);
+        }
+
+        .brand-section .brand-trust p {
+            margin: 0;
+        }
+
+        .brand-section .brand-trust h3 {
+            margin-bottom: 0.5rem;
+            color: #f8fafc;
+        }
+
+        .brand-section .brand-trust {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .brand-section .brand-trust .text-group {
+            flex: 1;
+        }
+
+        .brand-section .brand-grid {
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+        }
+
+        @media (min-width: 640px) {
+            .brand-section .brand-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .brand-section .brand-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .brand-section .brand-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .brand-card .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .brand-card .brand-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-card {
+            padding: 2rem;
+        }
+
+        .brand-card .brand-description {
+            min-height: 96px;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            box-shadow: 0 20px 60px rgba(14, 165, 233, 0.14);
+        }
+
+        .brand-card .brand-logo {
+            border: 1px solid rgba(56, 189, 248, 0.18);
+        }
+
+        .brand-card .brand-logo span {
+            color: #ffffff;
+        }
+
+        .brand-section .brand-grid {
+            gap: 1.5rem;
+        }
+
+        .brand-section .brand-trust-grid {
+            gap: 1rem;
+        }
+
+        .brand-section .brand-trust-grid .brand-trust {
+            min-height: 120px;
+        }
+
+        .brand-section .brand-trust .text-group p {
+            color: #94a3b8;
+        }
+
+        .brand-section .brand-trust .text-group h3 {
+            margin-bottom: 0.25rem;
+        }
+
+        .brand-section .brand-caption {
+            color: #94a3b8;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            background: linear-gradient(135deg, rgba(14, 165, 233, 0.2), rgba(56, 189, 248, 0.18));
+        }
+
+        .brand-section .brand-card .brand-logo span {
+            letter-spacing: 0.08em;
+        }
+
+        .brand-trust-grid .brand-trust {
+            background: rgba(8, 18, 35, 0.95);
+        }
+
+        .brand-section .brand-trust .icon {
+            min-width: 3rem;
+            min-height: 3rem;
+        }
+
+        .brand-section .brand-trust .icon i {
+            font-size: 1.1rem;
+        }
+
+        .brand-section .brand-trust-grid {
+            margin-top: 2.5rem;
+        }
+
+        .brand-section .brand-card .brand-description {
+            margin-bottom: 1rem;
+        }
+
+        .brand-section .brand-pill {
+            color: #cbd5e1;
+        }
+
+        .brand-section .brand-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            margin-bottom: 1.5rem;
+        }
+
+        .brand-section .brand-card:hover .brand-logo {
+            transform: translateY(-2px) scale(1.03);
+        }
+
+        .brand-section .brand-logo {
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .brand-section .brand-card {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .brand-section .brand-card::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.08), transparent 35%);
+            opacity: 0;
+            transition: opacity 0.35s ease;
+            pointer-events: none;
+        }
+
+        .brand-section .brand-card:hover::after {
+            opacity: 1;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            border-radius: 26px;
+        }
+
+        .brand-section .brand-card h3 {
+            letter-spacing: -0.02em;
+        }
+
+        .brand-section .brand-card .brand-description {
+            color: #cbd5e1;
+        }
+
+        .brand-pill {
+            margin-top: 1rem;
+        }
+
+        .brand-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-content {
+            min-height: 100px;
+        }
+
+        .brand-section .brand-trust-grid .brand-trust {
+            padding: 1.5rem;
+        }
+
+        .brand-section .brand-trust .text-group span {
+            color: #94a3b8;
+        }
+
+        .brand-section .brand-title {
+            letter-spacing: -0.04em;
+        }
+
+        .brand-section .brand-logo {
+            background: rgba(14, 165, 233, 0.16);
+        }
+
+        .brand-card .brand-logo span {
+            font-size: 1.45rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .brand-section .brand-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+
+        @media (min-width: 768px) {
+            .brand-section .brand-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .brand-section .brand-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.45rem;
+            padding: 0.75rem 1rem;
+            border-radius: 9999px;
+            background: rgba(14, 165, 233, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.18);
+            color: #cbd5e1;
+            font-size: 0.9rem;
+        }
+
+        .brand-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-grid {
+            gap: 1.5rem;
+        }
+
+        .brand-section .brand-card:hover {
+            border-color: rgba(56, 189, 248, 0.28);
+        }
+
+        .brand-section .brand-card .brand-logo {
+            padding: 0.85rem;
+        }
+
+        .brand-section .brand-logo span {
+            color: #eff6ff;
+        }
+
+        .brand-section .brand-card .brand-description {
+            margin-bottom: 1rem;
+        }
+
+        .brand-card .brand-description {
+            min-height: 88px;
+        }
+
+        .brand-section .brand-card .brand-content {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            min-height: 160px;
+        }
+
+        .brand-card .brand-content {
+            min-height: 140px;
+        }
+
+        .brand-trust-grid .brand-trust .icon {
+            flex-shrink: 0;
+        }
+
+        .brand-trust-grid .brand-trust h3 {
+            font-size: 1rem;
+        }
+
+        .brand-trust-grid .brand-trust p {
+            margin: 0;
+        }
+
+        .brand-section .brand-trust h3 {
+            color: #f8fafc;
+        }
+
+        .brand-section .brand-trust span {
+            color: #94a3b8;
+        }
+
+        .brand-section .brand-trust-grid {
+            grid-template-columns: repeat(1, minmax(0, 1fr));
+        }
+
+        @media (min-width: 768px) {
+            .brand-section .brand-trust-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (min-width: 1280px) {
+            .brand-section .brand-trust-grid {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+            }
+        }
+
+        .brand-section .brand-trust-grid .brand-trust {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .brand-section .brand-card h3 {
+            color: #eef2ff;
+        }
+
+        .brand-section .brand-card p {
+            color: #cbd5e1;
+        }
+
+        .brand-section .brand-trust .text-group p {
+            margin-top: 0.35rem;
+        }
+
+        .brand-section .brand-card {
+            min-height: 100%;
+        }
+
+        .brand-section .brand-card .brand-details {
+            min-height: 120px;
+        }
+
+        .brand-section .brand-trust .icon {
+            background: rgba(56, 189, 248, 0.1);
+        }
+
+        .brand-section .brand-trust .icon i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-trust .text-group {
+            flex: 1;
+        }
+
+        .brand-section .brand-trust .text-group h3 {
+            font-weight: 700;
+        }
+
+        .brand-section .brand-trust-grid {
+            gap: 1.25rem;
+        }
+
+        .brand-section .brand-card::after {
+            background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.12), transparent 45%);
+        }
+
+        .brand-section .brand-card:hover::after {
+            opacity: 0.85;
+        }
+
+        .brand-section .brand-logo {
+            color: #eff6ff;
+        }
+
+        .brand-section .brand-description {
+            min-height: 88px;
+        }
+
+        .brand-section .brand-card {
+            padding: 2rem;
+        }
+
+        .brand-section .brand-grid {
+            gap: 1.75rem;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            width: 72px;
+            height: 72px;
+        }
+
+        .brand-section .brand-card .brand-logo span {
+            font-size: 1.6rem;
+        }
+
+        .brand-section .brand-trust h3 {
+            font-size: 1rem;
+        }
+
+        .brand-section .brand-trust p {
+            font-size: 0.95rem;
+        }
+
+        .brand-section .brand-trust-grid {
+            margin-top: 2.75rem;
+        }
+
+        .brand-section .brand-card .brand-description {
+            margin-bottom: 1.25rem;
+        }
+
+        .brand-section .brand-pill {
+            margin-top: 1rem;
+        }
+
+        .brand-section .brand-card .brand-content {
+            min-height: 140px;
+        }
+
+        .brand-section .brand-card .brand-details {
+            min-height: 144px;
+        }
+
+        .brand-section .brand-card .brand-pill {
+            margin-top: auto;
+        }
+
+        .brand-section .brand-card .brand-content {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .brand-section .brand-trust-grid .brand-trust {
+            min-height: 140px;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            box-shadow: 0 28px 68px rgba(56, 189, 248, 0.14);
+        }
+
+        .brand-section .brand-card:hover .brand-logo {
+            transform: translateY(-2px) scale(1.02);
+        }
+
+        .brand-section .brand-logo {
+            transition: transform 0.35s ease, box-shadow 0.35s ease;
+        }
+
+        .brand-section .brand-trust .icon {
+            width: 3.25rem;
+            height: 3.25rem;
+        }
+
+        .brand-section .brand-trust .text-group {
+            min-width: 0;
+        }
+
+        .brand-section .brand-trust h3 {
+            margin-bottom: 0.4rem;
+        }
+
+        .brand-section .brand-trust p {
+            color: #94a3b8;
+        }
+
+        .brand-section .brand-card .brand-description {
+            font-size: 0.95rem;
+        }
+
+        .brand-section .brand-card h3 {
+            font-size: 1.2rem;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            border-radius: 26px;
+        }
+
+        .contact-apps {
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-youtube img,
+        .contact-viber img,
+        .contact-whatsapp img {
+            width: 45px;
+            height: 45px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 50%;
+            /* Removed hardcoded positioning: position: relative; bottom: 3.5rem; left: 47.5rem; */
+            /* Fixed: Icons now use flexbox container spacing via .contact-apps */
+        }
+
+        .brand-section .brand-card .brand-pill {
+            color: #cbd5e1;
+        }
+
+        .brand-section .brand-card .brand-pill i {
+            color: #38bdf8;
+        }
+
+        .brand-section .brand-card .brand-logo {
+            background: rgba(14, 165, 233, 0.16);
+        }
+
+        .brand-section .brand-card::after {
+            transition: opacity 0.35s ease;
+        }
+
+        .brand-section .brand-card .brand-details {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .text-4xl {
+            color: rgb(243, 243, 243);
+        }
+
+        .brand-section .brand-trust-grid .brand-trust {
+            background: rgba(10, 18, 35, 0.94);
+        }
+
+        .py-24 {
+            padding-top: 6rem;
+            padding-bottom: 3rem;
+        }
+
+        .brand-section .brand-card h3 {
+            letter-spacing: -0.03em;
+        }
+
+        .brand-section .brand-grid {
+            gap: 1.5rem;
+        }
+
+        .brand-section .brand-pill {
+            display: inline-flex;
+            align-items: center;
+            box-shadow: 0 45px 110px rgba(0, 0, 0, 0.3);
+        }
+
+        .section-segment {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .section-segment::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at top center, rgba(56, 189, 248, 0.06), transparent 34%);
+            pointer-events: none;
+        }
+
+        .hero-copy {
+            max-width: 34rem;
+            margin: 0 auto;
+        }
+
+        .hero-actions {
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        /* MOBILE RESPONSIVENESS FIX */
+        @media (max-width: 768px) {
+            .contact-youtube img,
+            .contact-viber img,
+            .contact-whatsapp img {
+                display: none;
+            }
+
+            .hero-badge {
+                margin-top: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300"> <!-- Navbar -->
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-blue-600 dark:text-blue-400">
+                    Ratna Electronics
+                </h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 lg:space-x-8">
+                <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Home</a>
+                <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Services</a>
+                <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Shop</a>
+                <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">About</a>
+                <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Contact</a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 pb-4">
+            <a href="#index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+            <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a>
+            <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Shop</a>
+            <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+            <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+        </div>
+    </div>
+</nav>
+    <section id="home"
+        class="hero-bg min-h-screen flex items-center justify-center relative overflow-hidden section-segment">
+        <div class="hero-wave"></div>
+        <div class="hero-particles"> <span class="hero-particle"
+                style="top: 12%; left: 18%; animation-duration: 14s;"></span> <span class="hero-particle"
+                style="top: 24%; left: 76%; animation-duration: 10s; width: 14px; height: 14px;"></span> <span
+                class="hero-particle" style="top: 71%; left: 14%; animation-duration: 18s; opacity: 0.55;"></span> <span
+                class="hero-particle"
+                style="top: 60%; left: 84%; animation-duration: 16s; width: 12px; height: 12px;"></span> <span
+                class="hero-particle" style="top: 42%; left: 50%; animation-duration: 20s; opacity: 0.4;"></span> </div>
+        <div class="hero-dot" style="top: 16%; left: 12%;"></div>
+        <div class="hero-dot alt" style="bottom: 18%; right: 14%; width: 18px; height: 18px;"></div>
+        <div class="relative z-10 text-center px-4 w-full mx-auto" data-aos="fade-up">
+            <div style="margin-top: 4rem;" class="inline-flex flex-wrap justify-center gap-3 mb-8"> <span class="hero-badge"><i
+                        class="fas fa-shield-alt"></i>Trusted Service Leader</span> <span class="hero-badge"><i
+                        class="fas fa-city"></i>Kathmandu Expertise</span> </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white mb-6 leading-tight hero-headline"> LED/LCD TV
+                Repair & Electronic Spare Parts in Kathmandu </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 hero-copy mx-auto"> Fast, reliable electronics repair with
+                genuine components, premium support, warranty protection, and a seamless service experience for every
+                customer. </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center hero-actions"> <a href="contact.html"
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-semibold transition glow">
+                    Contact Now </a> <a href="https://wa.me/9779851216859" target="_blank"
+                    class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full font-semibold transition glow">
+                    <i class="fab fa-whatsapp mr-2"></i>WhatsApp Chat </a> <a href="shop.html"
+                    class="glass text-white px-8 py-4 rounded-full font-semibold hover:glow transition"> Browse Products
+                </a> </div>
+            <p class="mt-6 text-sm text-gray-300/80 max-w-2xl mx-auto">Trusted by 1000+ customers in Kathmandu for fast
+                diagnostics, genuine spare parts, home service options, and premium warranty-backed repairs.</p>
+            <div class="mt-10 hero-quickstats"> <span class="hero-badge"><i class="fas fa-box-open"></i>Genuine
+                    Parts</span> <span class="hero-badge"><i class="fas fa-user-tie"></i>Expert Repair</span> <span
+                    class="hero-badge"><i class="fas fa-bolt"></i>Fast Service</span> <span class="hero-badge"><i
+                        class="fas fa-shield-alt"></i>Warranty Support</span> </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce"> <i
+                class="fas fa-chevron-down text-white text-2xl"></i> </div>
+    </section> <!-- Why Customers Trust Us -->
+    <section id="why" class="py-28 bg-slate-950/95 text-white section-segment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="section-heading">Why Customers Trust Us</h2>
+                <p class="section-subtitle">A premium repair partner that combines deep expertise, genuine components,
+                    fast turnaround, and clear pricing.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+                <div class="feature-card glass p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fas fa-user-tie"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Professional Technicians</h3>
+                    <p class="text-slate-300">Highly trained electronics experts with years of experience diagnosing and
+                        repairing premium TV brands.</p>
+                </div>
+                <div class="feature-card glass p-8" data-aos="fade-up" data-aos-delay="150">
+                    <div class="icon"><i class="fas fa-box-open"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Genuine Spare Parts</h3>
+                    <p class="text-slate-300">We use only authentic, high-quality spare parts to ensure a trusted,
+                        long-lasting repair solution.</p>
+                </div>
+                <div class="feature-card glass p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fas fa-stopwatch"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Fast Repair Service</h3>
+                    <p class="text-slate-300">Efficient service delivery with rapid diagnostics, fast turnaround, and
+                        transparent repair timelines.</p>
+                </div>
+                <div class="feature-card glass p-8" data-aos="fade-up" data-aos-delay="250">
+                    <div class="icon"><i class="fas fa-wallet"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Affordable Pricing</h3>
+                    <p class="text-slate-300">Premium repair care at fair prices, backed by clear estimates and no
+                        hidden fees.</p>
+                </div>
+            </div>
+        </div>
+    </section> <!-- How It Works -->
+    <section id="process" class="py-28 bg-slate-900 text-white section-segment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="section-heading">Our Repair Process</h2>
+                <p class="section-subtitle">A premium step-by-step process designed to deliver reliable electronics
+                    repair and clear communication.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-5 gap-6">
+                <div class="process-step glass p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fas fa-stethoscope"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Device Check</h3>
+                    <p class="text-slate-300">We inspect every component and circuit to identify the true root cause of
+                        the fault.</p>
+                </div>
+                <div class="process-step glass p-8" data-aos="fade-up" data-aos-delay="150">
+                    <div class="icon"><i class="fas fa-search"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Problem Diagnosis</h3>
+                    <p class="text-slate-300">Detailed diagnostics pinpoint whether the issue is panel, board, or power
+                        related.</p>
+                </div>
+                <div class="process-step glass p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fas fa-tools"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Repair & Replacement</h3>
+                    <p class="text-slate-300">Our experts repair or replace faulty parts using genuine OEM and premium
+                        components.</p>
+                </div>
+                <div class="process-step glass p-8" data-aos="fade-up" data-aos-delay="250">
+                    <div class="icon"><i class="fas fa-vial"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Quality Testing</h3>
+                    <p class="text-slate-300">Every repair goes through a strong quality check to ensure performance and
+                        safety.</p>
+                </div>
+                <div class="process-step glass p-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="icon"><i class="fas fa-truck-loading"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Customer Delivery</h3>
+                    <p class="text-slate-300">Choose secure delivery or pickup and receive your device in premium
+                        condition.</p>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Trusted Brands -->
+    <section id="brands" class="py-28 bg-slate-950/95 text-white section-segment brand-section">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="section-heading">Trusted Brands We Repair & Support</h2>
+                <p class="section-subtitle">We professionally repair and service leading global TV and electronics
+                    brands using expert-level diagnostics and genuine-quality components.</p>
+            </div>
+            <div class="brand-grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="120">
+                    <div class="brand-logo"><span>S</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">Samsung</h3>
+                        <p class="brand-description">Leading Samsung panel, power board, and display repairs with
+                            premium OEM-quality support.</p> <span class="brand-pill"><i
+                                class="fas fa-shield-alt"></i>Genuine Support</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="140">
+                    <div class="brand-logo"><span>LG</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">LG</h3>
+                        <p class="brand-description">Expert service for LG TVs and electronics, focusing on board-level
+                            diagnosis and secure repairs.</p> <span class="brand-pill"><i class="fas fa-cogs"></i>Expert
+                            Repair</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="160">
+                    <div class="brand-logo"><span>S</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">Sony</h3>
+                        <p class="brand-description">Premium Sony repair expertise for advanced display electronics and
+                            board-level failures.</p> <span class="brand-pill"><i
+                                class="fas fa-user-tie"></i>Professional Diagnostics</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="180">
+                    <div class="brand-logo"><span>T</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">TCL</h3>
+                        <p class="brand-description">TCL TV and board repair with a focus on rapid support, genuine
+                            parts, and performance validation.</p> <span class="brand-pill"><i
+                                class="fas fa-bolt"></i>Fast Diagnostics</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="200">
+                    <div class="brand-logo"><span>MI</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">Mi</h3>
+                        <p class="brand-description">Dedicated Mi device servicing for displays, power systems, and
+                            precision board repairs.</p> <span class="brand-pill"><i class="fas fa-star"></i>High
+                            Success Rate</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="220">
+                    <div class="brand-logo"><span>P</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">Panasonic</h3>
+                        <p class="brand-description">Premium Panasonic repair services for reliable circuitry, panels,
+                            and power modules.</p> <span class="brand-pill"><i class="fas fa-check-circle"></i>Genuine
+                            Parts</span>
+                    </div>
+                </div>
+                <div class="brand-card glass p-8 brand-content" data-aos="fade-up" data-aos-delay="240">
+                    <div class="brand-logo"><span>H</span></div>
+                    <div class="brand-details">
+                        <h3 class="text-xl font-semibold">Hisense</h3>
+                        <p class="brand-description">Expert Hisense repairs with secure handling, testing, and
+                            genuine-quality component replacement.</p> <span class="brand-pill"><i
+                                class="fas fa-handshake"></i>Trusted Support</span>
+                    </div>
+                </div>
+            </div>
+            <div class="brand-trust-grid mt-16" data-aos="fade-up" data-aos-delay="260">
+                <div class="brand-trust">
+                    <div class="icon"><i class="fas fa-box-open"></i></div>
+                    <div class="text-group">
+                        <h3>Genuine Parts Support</h3>
+                        <p>We use authentic components that match the original manufacturer standards.</p>
+                    </div>
+                </div>
+                <div class="brand-trust">
+                    <div class="icon"><i class="fas fa-search"></i></div>
+                    <div class="text-group">
+                        <h3>Professional Diagnostics</h3>
+                        <p>Every device is diagnosed with precision before any repair work begins.</p>
+                    </div>
+                </div>
+                <div class="brand-trust">
+                    <div class="icon"><i class="fas fa-user-tie"></i></div>
+                    <div class="text-group">
+                        <h3>Expert Technicians</h3>
+                        <p>Skilled repair experts deliver premium results and reliable service every time.</p>
+                    </div>
+                </div>
+                <div class="brand-trust">
+                    <div class="icon"><i class="fas fa-star"></i></div>
+                    <div class="text-group">
+                        <h3>High Repair Success Rate</h3>
+                        <p>We maintain a strong success rate with quality repairs and long-lasting fixes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Customer Trust Section -->
+    <section id="trust" class="py-24 bg-gradient-to-b from-slate-900 via-slate-950 to-black text-white section-segment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14" data-aos="fade-up">
+                <h2 class="section-heading">Premium Service Statistics</h2>
+                <p class="section-subtitle">Our repair excellence is backed by real performance metrics, fast support,
+                    and customer satisfaction.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                <div class="stat-card glass p-8 text-center" data-aos="fade-up" data-aos-delay="100">
+                    <div class="icon"><i class="fas fa-wrench"></i></div>
+                    <div class="text-5xl font-bold mb-2"><span data-count="5000">0</span>+</div>
+                    <p class="text-slate-300">Repairs Completed</p>
+                </div>
+                <div class="stat-card glass p-8 text-center" data-aos="fade-up" data-aos-delay="150">
+                    <div class="icon"><i class="fas fa-award"></i></div>
+                    <div class="text-5xl font-bold mb-2"><span data-count="10">0</span>+</div>
+                    <p class="text-slate-300">Years Experience</p>
+                </div>
+                <div class="stat-card glass p-8 text-center" data-aos="fade-up" data-aos-delay="200">
+                    <div class="icon"><i class="fas fa-smile"></i></div>
+                    <div class="text-5xl font-bold mb-2"><span data-count="98">0</span>%</div>
+                    <p class="text-slate-300">Happy Customers</p>
+                </div>
+                <div class="stat-card glass p-8 text-center" data-aos="fade-up" data-aos-delay="250">
+                    <div class="icon"><i class="fas fa-headset"></i></div>
+                    <div class="text-5xl font-bold mb-2"><span data-count="24">0</span>/7</div>
+                    <p class="text-slate-300">Support Availability</p>
+                </div>
+            </div>
+        </div>
+    </section> <!-- Popular Products Section -->
+    <section id="preview" class="py-28 bg-slate-950/95 text-white section-segment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="section-heading">Popular Products</h2>
+                <p class="section-subtitle">Explore our top-selling replacement parts and premium components for TV
+                    repair.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>In Stock</div> <img
+                        class="product-image mb-6" src="WhatsApp Image 2026-05-15 at 10.11.02 AM.jpeg" alt="">
+                    <h3 class="text-xl font-semibold mb-2">Samsung LED TV Motherboard</h3>
+                    <p class="text-slate-300 mb-4">Genuine replacement board for premium Samsung TV models, tested for
+                        full compatibility and performance.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 4,500</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order Samsung LED TV Motherboard"
+                        target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="150">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>In Stock</div>
+                    <div class="product-image mb-6"></div>
+                    <h3 class="text-xl font-semibold mb-2">LG LCD Power Supply</h3>
+                    <p class="text-slate-300 mb-4">Durable power module designed for smooth voltage delivery and
+                        long-term reliability.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 3,200</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order LG LCD Power Supply" target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>Limited Stock</div>
+                    <div class="product-image mb-6"></div>
+                    <h3 class="text-xl font-semibold mb-2">Sony Panel Ribbon</h3>
+                    <p class="text-slate-300 mb-4">Premium ribbon cable for superior image transfer and flawless screen
+                        performance.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 2,800</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order Sony Panel Ribbon" target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="250">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>In Stock</div>
+                    <div class="product-image mb-6"></div>
+                    <h3 class="text-xl font-semibold mb-2">Panasonic Backlight Strip</h3>
+                    <p class="text-slate-300 mb-4">High-grade backlight strip for even brightness distribution and
+                        reliable screen repair.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 1,950</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order Panasonic Backlight Strip"
+                        target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="300">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>In Stock</div>
+                    <div class="product-image mb-6"></div>
+                    <h3 class="text-xl font-semibold mb-2">TCL Power Board</h3>
+                    <p class="text-slate-300 mb-4">Reliable replacement board made for TCL TVs with stable voltage
+                        control and safety protection.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 3,000</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order TCL Power Board" target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+                <div class="product-card glass p-8" data-aos="fade-up" data-aos-delay="350">
+                    <div class="product-badge mb-4"><i class="fas fa-check-circle"></i>In Stock</div>
+                    <div class="product-image mb-6"></div>
+                    <h3 class="text-xl font-semibold mb-2">Premium Repair Kit</h3>
+                    <p class="text-slate-300 mb-4">Complete repair toolkit for technicians, including precision tools
+                        and premium components.</p>
+                    <div class="text-blue-400 font-semibold text-lg mb-4">Rs 1,200</div> <a
+                        href="https://wa.me/9779851216859?text=I want to order Premium Repair Kit" target="_blank"
+                        class="block bg-green-600 hover:bg-green-700 text-white px-4 py-3 rounded-lg text-center font-semibold transition">Order
+                        on WhatsApp</a>
+                </div>
+            </div>
+            <div class="mt-10 text-center" data-aos="fade-up" data-aos-delay="400"> <a href="shop.html"
+                    class="bg-blue-600 hover:bg-blue-700 text-white px-10 py-4 rounded-full font-semibold transition glow">View
+                    All Products</a> </div>
+        </div>
+    </section> <!-- FAQ Section -->
+    <section id="faq" class="py-24 bg-slate-950 text-white section-segment">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="section-heading">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Answers to the most common questions about our repair timelines, parts,
+                    warranty, and support process.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <details class="faq-item" data-aos="fade-up" data-aos-delay="100" open>
+                    <summary class="faq-summary"><span>How long does a typical TV repair take?</span><span
+                            class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                    <div class="faq-answer">Most repairs are completed within 1–4 days depending on part availability
+                        and the complexity of the issue. We provide transparent timelines immediately after diagnostics.
+                    </div>
+                </details>
+                <details class="faq-item" data-aos="fade-up" data-aos-delay="150">
+                    <summary class="faq-summary"><span>Do you use genuine spare parts?</span><span class="faq-icon"><i
+                                class="fas fa-plus"></i></span></summary>
+                    <div class="faq-answer">Yes. We use genuine or premium equivalent spare parts for every repair to
+                        ensure durability, compatibility, and reliable performance.</div>
+                </details>
+                <details class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <summary class="faq-summary"><span>Is there a warranty on repairs?</span><span class="faq-icon"><i
+                                class="fas fa-plus"></i></span></summary>
+                    <div class="faq-answer">All repairs are backed by warranty support on both parts and workmanship, so
+                        you have added peace of mind after service.</div>
+                </details>
+                <details class="faq-item" data-aos="fade-up" data-aos-delay="250">
+                    <summary class="faq-summary"><span>Can you pick up and deliver my device?</span><span
+                            class="faq-icon"><i class="fas fa-plus"></i></span></summary>
+                    <div class="faq-answer">Absolutely. We offer convenient home pickup and delivery across Kathmandu,
+                        with secure handling and timely updates.</div>
+                </details>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 px-4 bg-slate-950 section-segment">
+        <div
+            class="max-w-7xl mx-auto cta-banner p-12 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Need Fast TV Repair in Kathmandu?</h2>
+                <p class="text-slate-300 max-w-3xl">Reach our expert team now for premium repair service, genuine parts,
+                    and instant support via WhatsApp — with industry-leading speed and accountability.</p>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-4"> <a href="https://wa.me/9779851216859" target="_blank"
+                    class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full font-semibold transition glow">WhatsApp
+                    Now</a> <a href="contact.html"
+                    class="glass text-white px-8 py-4 rounded-full font-semibold hover:glow transition">Request
+                    Service</a> </div>
+        </div>
+    </section>
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Ratna Electronics</h3>
+                    <p class="text-gray-400">Premium electronics repair and spare parts in Kathmandu, Nepal.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">LED TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">LCD TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Motherboard Repair</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Shop</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <p class="text-gray-400">Kathmandu, Nepal</p> <a href="https://wa.me/9779851216859"
+                        class="text-green-400 hover:text-green-300 transition">+977 9851216859</a>
+                </div>
+                <!-- <div class="contact-apps">
+                    <a class="contact-youtube" href="https://www.facebook.com/ratnaelectronics">
+                        <img src="Screenshot 2026-05-16 130624.png" alt=""> </a>
+                    <a class="contact-whatsapp" href="https://www.instagram.com/ratnaelectronics"> 
+                        <img src="Screenshot 2026-05-16 131025.png"alt=""> 
+                    </a> 
+                </div> -->
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Ratna Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer> <!-- Floating WhatsApp Button --> <a href="https://wa.me/9779851216859" target="_blank"
+        class="floating-btn bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg glow transition"> <i
+            class="fab fa-whatsapp text-2xl"></i> </a>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

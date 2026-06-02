@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - LED LCD Repair Ratna Electronics</title>
+    <meta name="description"
+        content="Contact Ratna Electronics for premium electronics repair services and spare parts in Kathmandu, Nepal. WhatsApp, phone, and location details.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .dark .glass {
+            background: rgb(233 233 233 / 78%);
+            border: 1px solid rgb(47 88 216 / 50%);
+        }
+
+        .glass {
+            background: rgba(31, 29, 29, 0.1);
+            /* backdrop-filter: blur(10px); */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .glow {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+
+        .text-gray-900 {
+            --tw-text-opacity: 1;
+            color: rgb(255, 255, 255);
+        }
+
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+
+        .contact-apps {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+        }
+
+
+        .contact-youtube img,
+        .contact-viber img,
+        .contact-whatsapp img {
+            width: 45px;
+            height: 45px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-radius: 50%;
+            /* Removed hardcoded positioning: position: relative; bottom: 2rem; right: 11rem; */
+            /* Fixed: Icons now use flexbox container spacing via .contact-apps */
+        }
+
+        .space-x-8 {
+            color: white;
+        }
+
+        .p-8 {
+            border: 2px solid black;
+        }
+    </style>
+</head>
+
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300">
+    <!-- Navbar -->
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 glass shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <h1 class="text-2xl font-bold text-blue-600 dark:text-blue-400">
+                    Ratna Electronics
+                </h1>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-4 lg:space-x-8">
+                <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Home</a>
+                <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Services</a>
+                <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Shop</a>
+                <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">About</a>
+                <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition text-sm lg:text-base">Contact</a>
+            </div>
+
+            <!-- Hamburger Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-toggle" class="text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 pb-4">
+            <a href="index.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Home</a>
+            <a href="services.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Services</a>
+            <a href="shop.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Shop</a>
+            <a href="about.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">About</a>
+            <a href="contact.html" class="hover:text-blue-600 dark:hover:text-blue-400 transition">Contact</a>
+        </div>
+    </div>
+</nav>
+
+    <!-- Hero Section -->
+    <section class="pt-24 pb-12 bg-gradient-to-br from-blue-900 to-black text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4" data-aos="fade-up">Contact Us</h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="100">
+                Get in touch for premium electronics repair services and genuine spare parts.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-20 bg-white dark:bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                <div class="p-8 rounded-xl text-center hover:glow transition" data-aos="fade-up">
+                    <i class="fab fa-whatsapp text-5xl text-green-600 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">WhatsApp</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Instant communication for quick inquiries</p>
+                    <a href="https://wa.me/9779851216859" target="_blank"
+                        class="inline-block bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                        <i class="fab fa-whatsapp mr-2"></i>Chat Now
+                    </a>
+                    <p class="text-lg font-semibold text-green-600 mt-4">+977 9851216859</p>
+                </div>
+                <div class="p-8 rounded-xl text-center hover:glow transition" data-aos="fade-up" data-aos-delay="100">
+                    <i class="fas fa-phone text-5xl text-blue-600 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Phone</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Call us for immediate assistance</p>
+                    <a href="tel:+9779851216859"
+                        class="inline-block bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                        <i class="fas fa-phone mr-2"></i>Call Now
+                    </a>
+                    <p class="text-lg font-semibold text-blue-600 mt-4">+977 9851216859</p>
+                </div>
+                <div class="p-8 rounded-xl text-center hover:glow transition" data-aos="fade-up" data-aos-delay="200">
+                    <i class="fas fa-map-marker-alt text-5xl text-red-600 mb-6"></i>
+                    <h3 class="text-2xl font-bold mb-4">Location</h3>
+                    <p class="text-gray-600 dark:text-gray-300 mb-4">Visit our workshop in Kathmandu</p>
+                    <a href="#map"
+                        class="inline-block bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                        <i class="fas fa-map mr-2"></i>View Map
+                    </a>
+                    <p class="text-sm text-gray-600 dark:text-gray-300 mt-4">Kathmandu, Nepal</p>
+                </div>
+            </div>
+
+            <!-- Contact Form and Map -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-bold mb-8">Send us a Message</h2>
+                    <form id="contact-form" class="box glass p-8 rounded-xl">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-sm font-semibold mb-2">Full Name</label>
+                                <input type="text" id="name" name="name" required
+                                    class="w-full px-4 py-3 rounded-lg glass focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-semibold mb-2">Email</label>
+                                <input type="email" id="email" name="email" required
+                                    class="w-full px-4 py-3 rounded-lg glass focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label for="phone" class="block text-sm font-semibold mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" required
+                                class="w-full px-4 py-3 rounded-lg glass focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div class="mb-6">
+                            <label for="service" class="block text-sm font-semibold mb-2">Service Needed</label>
+                            <select id="service" name="service" required
+                                class="w-full px-4 py-3 rounded-lg glass focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select Service</option>
+                                <option value="led-repair">LED TV Repair</option>
+                                <option value="lcd-repair">LCD TV Repair</option>
+                                <option value="motherboard">Motherboard Repair</option>
+                                <option value="power-supply">Power Supply Repair</option>
+                                <option value="tcon">T-Con Board Repair</option>
+                                <option value="spare-parts">Spare Parts Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-sm font-semibold mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" required
+                                class="w-full px-4 py-3 rounded-lg glass focus:outline-none focus:ring-2 focus:ring-blue-500 resize-none"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-lg font-semibold transition glow">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+                <div data-aos="fade-left">
+                    <h2 class="text-3xl font-bold mb-8">Find Us</h2>
+                    <div id="map" class="glass p-4 rounded-xl h-96">
+                        <iframe src="https://www.google.com/maps?q=27.7076691,85.3119791&z=17&output=embed" width="100%"
+                            height="100%" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Hours -->
+    <section class="py-20 bg-gray-50 dark:bg-gray-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Business Hours</h2>
+                <p class="text-gray-600 dark:text-gray-300">We're here to serve you</p>
+            </div>
+            <div class="glass p-8 rounded-xl max-w-2xl mx-auto" data-aos="fade-up">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="text-center">
+                        <h3 class="text-xl font-bold mb-4">Workshop Hours</h3>
+                        <div class="space-y-2 text-gray-600 dark:text-gray-300">
+                            <p><span class="font-semibold">Sunday - Friday:</span> 9:00 AM - 6:00 PM</p>
+                            <p><span class="font-semibold">Saturday:</span> 9:00 AM - 4:00 PM</p>
+                            <p class="text-red-600 font-semibold">Closed on Public Holidays</p>
+                        </div>
+                    </div>
+                    <div class="text-center">
+                        <h3 class="text-xl font-bold mb-4">Emergency Service</h3>
+                        <div class="space-y-2 text-gray-600 dark:text-gray-300">
+                            <p><span class="font-semibold">24/7 Support:</span></p>
+                            <a href="https://wa.me/9779851216859"
+                                class="text-green-600 hover:text-green-500 transition font-semibold">
+                                WhatsApp: +977 9851216859
+                            </a>
+                            <p class="text-sm mt-2">For urgent repairs and inquiries</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-white dark:bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
+            </div>
+            <div class="space-y-6">
+                <div class="glass p-6 rounded-xl" data-aos="fade-up">
+                    <h3 class="text-lg font-bold mb-2">Do you provide home service?</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Yes, we offer convenient home pickup and delivery
+                        services throughout Kathmandu valley.</p>
+                </div>
+                <div class="glass p-6 rounded-xl" data-aos="fade-up" data-aos-delay="100">
+                    <h3 class="text-lg font-bold mb-2">What's your repair warranty?</h3>
+                    <p class="text-gray-600 dark:text-gray-300">All our repairs come with a comprehensive 6-month
+                        warranty covering parts and labor.</p>
+                </div>
+                <div class="glass p-6 rounded-xl" data-aos="fade-up" data-aos-delay="200">
+                    <h3 class="text-lg font-bold mb-2">Do you use genuine parts?</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Absolutely! We only use authentic, high-quality spare
+                        parts from trusted manufacturers.</p>
+                </div>
+                <div class="glass p-6 rounded-xl" data-aos="fade-up" data-aos-delay="300">
+                    <h3 class="text-lg font-bold mb-2">How long does repair take?</h3>
+                    <p class="text-gray-600 dark:text-gray-300">Most repairs are completed within 2-3 business days.
+                        Complex repairs may take up to a week.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Ratna Electronics</h3>
+                    <p class="text-gray-400">Premium electronics repair and spare parts in Kathmandu, Nepal.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition">LED TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">LCD TV Repair</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Motherboard Repair</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="shop.html" class="hover:text-white transition">Shop</a></li>
+                        <li><a href="about.html" class="hover:text-white transition">About</a></li>
+                        <li><a href="services.html" class="hover:text-white transition">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <p class="text-gray-400">Kathmandu, Nepal</p>
+                    <a href="https://wa.me/9779851216859" class="text-green-400 hover:text-green-300 transition">+977
+                        9851216859</a>
+                </div>
+            </div>
+            <!-- <div class="contact-apps">
+                <a class="contact-youtube" href="https://www.facebook.com/ratnaelectronics">
+                    <img src="Screenshot 2026-05-16 130624.png" alt="">
+                </a>
+
+                <a class="contact-whatsapp" href="https://www.instagram.com/ratnaelectronics">
+                    <img src="Screenshot 2026-05-16 131025.png" alt="">
+                </a>
+            </div> -->
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Ratna Electronics. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/9779851216859" target="_blank"
+        class="floating-btn bg-green-600 hover:bg-green-700 text-white p-4 rounded-full shadow-lg glow transition">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
